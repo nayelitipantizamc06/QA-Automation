@@ -1,0 +1,21 @@
+{
+  "name": "reto-qa-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+     "cy:open": "cypress open",
+  "cy:run": "cypress run",
+  "cy:run:e2e": "cypress run --spec 'cypress/e2e/ecommerce/**/*.cy.js'",
+  "cy:run:api": "cypress run --spec 'cypress/e2e/api/**/*.cy.js'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^16.5.1",
+    "cypress-mochawesome-reporter": "^5.0.0"
+  }
+  
+}
